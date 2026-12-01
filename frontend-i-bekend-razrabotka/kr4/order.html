@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Оформление заказа</title>
+ <link rel="stylesheet" href="css/style.css">
+ <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+ <header>
+ <h1>Оформление заказа</h1>
+ </header>
+ <main>
+ <form class="order-form">
+ <div class="form-group">
+ <label for="name">Имя:</label>
+ <input type="text" id="name" name="name" required>
+ </div>
+ <div class="form-group">
+ <label for="email">Email:</label>
+ <input type="email" id="email" name="email" required>
+ </div>
+ <div class="form-group">
+ <label for="phone">Телефон:</label>
+ <input type="tel" id="phone" name="phone" placeholder="+79001234567" required>
+ </div>
+ <div class="form-messages">
+ <!-- Сообщения об ошибках/успехе будут выводиться здесь JS -->
+ </div>
+ <button type="submit">Отправить заявку</button>
+ </form>
+ </main>
+ <script type="module" src="js/main.js"></script>
+</body>
+</html>

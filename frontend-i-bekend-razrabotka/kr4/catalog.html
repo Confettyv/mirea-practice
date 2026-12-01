@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Каталог товаров</title>
+ <link rel="stylesheet" href="css/style.css">
+ <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+ <header>
+ <h1>Каталог товаров</h1>
+ </header>
+ <main>
+ <div class="controls">
+ <input type="text" class="search-input" placeholder="Поиск товаров...">
+ <select class="category-filter">
+ <option value="Все категории">Все категории</option>
+ <option value="Аудио">Аудио</option>
+ <option value="Умные часы">Умные часы</option>
+ <option value="Рюкзаки">Рюкзаки</option>
+ <option value="Обувь">Обувь</option>
+ <option value="Смартфоны">Смартфоны</option>
+ <option value="Электроника">Электроника</option>
+ <option value="Компьютерные аксессуары">Компьютерные аксессуары</option>
+ </select>
+ <select class="sort-select">
+ <option value="default">Сортировать</option>
+ <option value="price-asc">По цене: по возрастанию</option>
+ <option value="price-desc">По цене: по убыванию</option>
+ <option value="name-asc">По названию: А-Я</option>
+ <option value="name-desc">По названию: Я-А</option>
+ </select>
+ <div class="product-count"></div>
+ </div>
+ <div class="product-list">
+ <!-- Карточки товаров будут генерироваться здесь JS -->
+ </div>
+ </main>
+ <script type="module" src="js/main.js"></script>
+</body>
+</html>
